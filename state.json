@@ -5,46 +5,46 @@
       "url": "https://www.chinesetest.cn/",
       "failures": 0,
       "failureReported": false,
-      "lastChecked": "2026-11-30T09:27:53.825Z",
-      "lines": 157,
+      "lastChecked": "2026-12-07T09:26:51.154Z",
+      "lines": 161,
       "cfg": "{\"links\":true,\"ignore\":[]}",
-      "lastChanged": "2026-11-09T07:39:39.385Z"
+      "lastChanged": "2026-12-07T09:26:51.154Z"
     },
     "cti-hsk": {
       "url": "https://www.chinesetest.cn/HSK",
       "failures": 0,
       "failureReported": false,
-      "lastChecked": "2026-11-30T09:27:53.825Z",
-      "lines": 136,
+      "lastChecked": "2026-12-07T09:26:51.154Z",
+      "lines": 137,
       "cfg": "{\"links\":true,\"ignore\":[]}",
-      "lastChanged": "2026-11-09T07:39:39.385Z"
+      "lastChanged": "2026-12-07T09:26:51.154Z"
     },
     "cti-hsk4": {
       "url": "https://www.chinesetest.cn/HSK/4",
       "failures": 0,
       "failureReported": false,
-      "lastChecked": "2026-11-30T09:27:53.825Z",
-      "lines": 154,
+      "lastChecked": "2026-12-07T09:26:51.154Z",
+      "lines": 155,
       "cfg": "{\"links\":true,\"ignore\":[]}",
-      "lastChanged": "2026-11-23T08:35:17.917Z"
+      "lastChanged": "2026-12-07T09:26:51.154Z"
     },
     "cti-news": {
       "url": "https://www.chinesetest.cn/news",
       "failures": 0,
       "failureReported": false,
-      "lastChecked": "2026-11-30T09:27:53.825Z",
-      "lines": 99,
+      "lastChecked": "2026-12-07T09:26:51.154Z",
+      "lines": 100,
       "cfg": "{\"links\":true,\"ignore\":[]}",
-      "lastChanged": "2026-11-09T07:39:39.385Z"
+      "lastChanged": "2026-12-07T09:26:51.154Z"
     },
     "cti-calendar-2026": {
       "url": "https://www.chinesetest.cn/news/50278989",
       "failures": 0,
       "failureReported": false,
-      "lastChecked": "2026-11-30T09:27:53.825Z",
-      "lines": 100,
+      "lastChecked": "2026-12-07T09:26:51.154Z",
+      "lines": 101,
       "cfg": "{\"links\":true,\"ignore\":[]}",
-      "lastChanged": "2026-11-09T07:39:39.385Z"
+      "lastChanged": "2026-12-07T09:26:51.154Z"
     },
     "clec-home": {
       "url": "http://www.chinese.cn/",
@@ -57,7 +57,7 @@
       "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/t20210329_523304.html",
       "failures": 0,
       "failureReported": false,
-      "lastChecked": "2026-11-30T09:27:53.825Z",
+      "lastChecked": "2026-12-07T09:26:51.154Z",
       "lines": 45,
       "lastChanged": "2026-10-26T05:46:44.766Z",
       "cfg": "{\"links\":false,\"ignore\":[\"网站地图\"]}"
@@ -67,9 +67,10 @@
       "failures": 0,
       "failureReported": false,
       "cfg": "{\"links\":true,\"ignore\":[]}",
-      "lastChecked": "2026-11-30T09:27:53.825Z",
-      "lines": 100
+      "lastChecked": "2026-12-07T09:26:51.154Z",
+      "lines": 101,
+      "lastChanged": "2026-12-07T09:26:51.154Z"
     }
   },
-  "lastRun": "2026-11-30T09:27:53.825Z"
+  "lastRun": "2026-12-07T09:26:51.154Z"
 }

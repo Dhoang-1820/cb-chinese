@@ -33,7 +33,7 @@ HSK3.0
 [/InfoEditServer]
 合作考试
 [/TestPartners]
-[https://ccsktest.org/]
+[/CCSK]
 GIIP国际青年创新实习计划
 Global Innovation Internship Project
 下载报名资料
@@ -68,6 +68,7 @@ CTI
 [/news/50278976]
 关于考试
 成绩服务
+CCSK 职业中文测试 [https://ccsktest.org/]
 教师
 国际中文教师证书 [https://www.chineseteacher.org.cn/]
 教师发展 [http://hr.chinesetest.cn/]

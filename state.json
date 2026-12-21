@@ -5,7 +5,7 @@
       "url": "https://www.chinesetest.cn/",
       "failures": 0,
       "failureReported": false,
-      "lastChecked": "2026-12-14T15:16:07.455Z",
+      "lastChecked": "2026-12-21T06:53:43.873Z",
       "lines": 161,
       "cfg": "{\"links\":true,\"ignore\":[]}",
       "lastChanged": "2026-12-14T15:16:07.455Z"
@@ -14,7 +14,7 @@
       "url": "https://www.chinesetest.cn/HSK",
       "failures": 0,
       "failureReported": false,
-      "lastChecked": "2026-12-14T15:16:07.455Z",
+      "lastChecked": "2026-12-21T06:53:43.873Z",
       "lines": 137,
       "cfg": "{\"links\":true,\"ignore\":[]}",
       "lastChanged": "2026-12-07T09:26:51.154Z"
@@ -23,16 +23,16 @@
       "url": "https://www.chinesetest.cn/HSK/4",
       "failures": 0,
       "failureReported": false,
-      "lastChecked": "2026-12-14T15:16:07.455Z",
+      "lastChecked": "2026-12-21T06:53:43.873Z",
       "lines": 155,
       "cfg": "{\"links\":true,\"ignore\":[]}",
-      "lastChanged": "2026-12-07T09:26:51.154Z"
+      "lastChanged": "2026-12-21T06:53:43.873Z"
     },
     "cti-news": {
       "url": "https://www.chinesetest.cn/news",
       "failures": 0,
       "failureReported": false,
-      "lastChecked": "2026-12-14T15:16:07.455Z",
+      "lastChecked": "2026-12-21T06:53:43.873Z",
       "lines": 100,
       "cfg": "{\"links\":true,\"ignore\":[]}",
       "lastChanged": "2026-12-07T09:26:51.154Z"
@@ -41,7 +41,7 @@
       "url": "https://www.chinesetest.cn/news/50278989",
       "failures": 0,
       "failureReported": false,
-      "lastChecked": "2026-12-14T15:16:07.455Z",
+      "lastChecked": "2026-12-21T06:53:43.873Z",
       "lines": 101,
       "cfg": "{\"links\":true,\"ignore\":[]}",
       "lastChanged": "2026-12-07T09:26:51.154Z"
@@ -57,7 +57,7 @@
       "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202103/t20210329_523304.html",
       "failures": 0,
       "failureReported": false,
-      "lastChecked": "2026-12-14T15:16:07.455Z",
+      "lastChecked": "2026-12-21T06:53:43.873Z",
       "lines": 45,
       "lastChanged": "2026-10-26T05:46:44.766Z",
       "cfg": "{\"links\":false,\"ignore\":[\"网站地图\"]}"
@@ -67,10 +67,10 @@
       "failures": 0,
       "failureReported": false,
       "cfg": "{\"links\":true,\"ignore\":[]}",
-      "lastChecked": "2026-12-14T15:16:07.455Z",
+      "lastChecked": "2026-12-21T06:53:43.873Z",
       "lines": 101,
       "lastChanged": "2026-12-07T09:26:51.154Z"
     }
   },
-  "lastRun": "2026-12-14T15:16:07.455Z"
+  "lastRun": "2026-12-21T06:53:43.873Z"
 }
